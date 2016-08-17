@@ -1,3 +1,3 @@
 Welcome to the Game_TM wiki!
 
-![my image](Images/instructions.png)
+![my image](wiki/Images/instructions.png)
