@@ -1,1 +1,1 @@
-q
+This is where the gameplay will be shown.
