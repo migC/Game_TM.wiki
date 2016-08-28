@@ -1,2 +1,1 @@
-s
-![my image](wiki/Images/website.png)
+This is the assets section of the wiki.
