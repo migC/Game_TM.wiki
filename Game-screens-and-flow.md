@@ -1,1 +1,1 @@
-a
+This is where all the screenshots will be displayed.
