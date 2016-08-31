@@ -1,2 +1,3 @@
 This is the assets section of the wiki.
-/Game_TM/Images/instructions.png
+
+![instructions](https://raw.githubusercontent.com/wiki/migC/Game_TM/Images/instructions.png)
