@@ -3,4 +3,3 @@
 * Visual and audio style are at the basic level of designing which works in any low performance devices. 
 
 ![play again](https://raw.githubusercontent.com/wiki/migC/Game_TM/Images/play again or go home.png)
-![moving and arranging](https://raw.githubusercontent.com/wiki/migC/Game_TM/Images/arranging and moving.png)
