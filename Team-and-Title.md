@@ -5,4 +5,4 @@
 * Hirustaa Manirajan-101024690
 * Nishantha Kumara-7038186
 
-[[Images/Migara.jpg]]
+[[Images/Migara.png]]
