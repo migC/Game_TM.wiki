@@ -2,8 +2,7 @@
 
 * Tom Latimer-9718648
 * Migara Gunarathne-101002269
-[[Images/Migara.jpg]]
 * Hirustaa Manirajan-101024690
 * Nishantha Kumara-7038186
 
-
+[[Images/Migara.jpg]]
